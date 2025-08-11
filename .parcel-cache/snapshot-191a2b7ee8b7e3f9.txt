@@ -1,0 +1,26 @@
+25
+46C:\Users\TOBE\Desktop\professonal-website\dist133993916043677709 1
+73C:\Users\TOBE\Desktop\professonal-website\dist\video-preview.fc33a08e.png133993915881862315 0
+48C:\Users\TOBE\Desktop\professonal-website\images133984332223139401 1
+52C:\Users\TOBE\Desktop\professonal-website\index.html133993916041192075 0
+67C:\Users\TOBE\Desktop\professonal-website\dist\hero-bg.6ee6f630.png133993915881862315 0
+49C:\Users\TOBE\Desktop\professonal-website\main.js133989668330450731 0
+67C:\Users\TOBE\Desktop\professonal-website\dist\favicon.88402922.ico133993915539993790 0
+51C:\Users\TOBE\Desktop\professonal-website\style.css133993914970061971 0
+54C:\Users\TOBE\Desktop\professonal-website\package.json133993913986537496 0
+66C:\Users\TOBE\Desktop\professonal-website\professional website.txt133984322577470469 0
+82C:\Users\TOBE\Desktop\professonal-website\dist\professonal-website.c4775257.js.map133993915540827523 0
+60C:\Users\TOBE\Desktop\professonal-website\images\favicon.ico133984332220951848 0
+67C:\Users\TOBE\Desktop\professonal-website\images\hero-bg-mobile.png133984332221733132 0
+60C:\Users\TOBE\Desktop\professonal-website\images\hero-bg.png133984332221420588 0
+57C:\Users\TOBE\Desktop\professonal-website\images\logo.png133984332222201834 0
+63C:\Users\TOBE\Desktop\professonal-website\images\logo-white.png133984332222514371 0
+57C:\Users\TOBE\Desktop\professonal-website\dist\index.html133993916043638717 0
+59C:\Users\TOBE\Desktop\professonal-website\images\screen.png133984332222983237 0
+66C:\Users\TOBE\Desktop\professonal-website\images\video-preview.png133984332223451855 0
+64C:\Users\TOBE\Desktop\professonal-website\dist\logo.d4f8fe33.png133993915881849484 0
+78C:\Users\TOBE\Desktop\professonal-website\dist\professonal-website.3464ddca.js133993915540679944 0
+82C:\Users\TOBE\Desktop\professonal-website\dist\professonal-website.3464ddca.js.map133993915540827523 0
+79C:\Users\TOBE\Desktop\professonal-website\dist\professonal-website.3a01df49.css133993915539219142 0
+83C:\Users\TOBE\Desktop\professonal-website\dist\professonal-website.3a01df49.css.map133993915539290891 0
+78C:\Users\TOBE\Desktop\professonal-website\dist\professonal-website.c4775257.js133993915540679944 0
